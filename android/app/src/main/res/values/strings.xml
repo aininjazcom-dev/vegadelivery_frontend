@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">VegaDelivery</string>
+    <string name="title_activity_main">VegaDelivery</string>
+    <string name="package_name">io.vega.delivery</string>
+    <string name="custom_url_scheme">io.vega.delivery</string>
+</resources>
